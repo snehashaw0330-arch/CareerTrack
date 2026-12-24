@@ -32,7 +32,7 @@ import {
 
 import "./App.css";
 
-const API = "http://localhost:5000/api/applications";
+const API = "https://careertrack-backend-f0i2.onrender.com/api/applications";
 
 const EMPTY_FORM = {
   company: "",
