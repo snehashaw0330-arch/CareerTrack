@@ -2,6 +2,14 @@
 
 CareerTrack is a MERN stack web application designed to help job seekers manage and track their job applications in one place. It provides a centralized dashboard to organize applications, monitor progress, and gain insights into job search activities.
 
+## Live Demo
+
+🌐 **Live Website:** https://career-track-rho-olive.vercel.app
+
+🔗 **Backend API:** https://careertrack-backend-f0i2.onrender.com
+
+💻 **GitHub Repository:** https://github.com/snehashaw0330-arch/CareerTrack
+
 ## Features
 
 - Add new job applications.
@@ -250,8 +258,8 @@ Code0 was used as a development assistance tool, while the final implementation 
 
 - User authentication is not currently implemented.
 - The application requires an active MongoDB Atlas connection.
-- The application is currently configured for local development.
 - Email notifications and resume uploads are not yet implemented.
+
 
 ## Author
 
